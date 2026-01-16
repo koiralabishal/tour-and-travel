@@ -1,0 +1,485 @@
+/* Contact Section Styles */
+:root {
+  --primary-orange: #ff6b6b;
+  --primary-dark-orange: #ff5252;
+  --primary-light-orange: #ffe5e5;
+}
+
+.tbt-contact-section {
+  padding: 4rem 1rem;
+  background: #f8f9fa;
+}
+
+.tbt-contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header Styles */
+.tbt-contact-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.tbt-contact-title {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  position: relative;
+  display: inline-block;
+}
+
+.tbt-contact-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: var(--primary-orange);
+}
+
+.tbt-contact-subtitle {
+  color: #666;
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 1rem auto;
+}
+
+/* Stats Grid Styles */
+.tbt-contact-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.tbt-stat-card {
+  background: white;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.tbt-stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.tbt-stat-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--primary-orange);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.tbt-stat-label {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* Contact Flex Container */
+.tbt-contact-flex-container {
+  display: flex;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+/* Info Section Styles */
+.tbt-contact-info-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.tbt-info-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.tbt-info-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.tbt-info-icon {
+  font-size: 1.5rem;
+  color: var(--primary-orange);
+}
+
+.tbt-info-header h3 {
+  color: #2c3e50;
+  margin: 0;
+}
+
+.tbt-info-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tbt-contact-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #666;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.tbt-contact-link:hover {
+  color: var(--primary-orange);
+}
+
+.tbt-direction-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary-orange);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.tbt-direction-link:hover {
+  color: var(--primary-dark-orange);
+}
+
+.tbt-hours-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #666;
+}
+
+.tbt-hours-row.tbt-emergency {
+  color: var(--primary-orange);
+  font-weight: 500;
+}
+
+/* Form Section Styles */
+.tbt-contact-form-section {
+  flex: 1;
+}
+
+.tbt-contact-form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.tbt-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  position: relative;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #e1e1e1;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--primary-color);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(var(--primary-color-rgb), 0.1);
+}
+
+.form-group textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.tbt-submit-button {
+  background: var(--primary-color);
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+/* .tbt-submit-button:hover {
+  background: var(--primary-color-dark);
+  transform: translateY(-2px);
+} */
+
+.tbt-submit-button:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.button-icon {
+  font-size: 1.1rem;
+}
+
+.submit-status {
+  margin-top: 1rem;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.submit-status.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.submit-status.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* Social Section Styles */
+.tbt-social-section {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.tbt-social-section h3 {
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.tbt-social-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.tbt-social-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: var(--social-color);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.tbt-social-icon:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* Map Section Styles */
+.tbt-map-section {
+  margin-bottom: 4rem;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Trust Grid Styles */
+.tbt-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.tbt-trust-card {
+  background: white;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.tbt-trust-icon {
+  font-size: 2rem;
+  color: var(--primary-orange);
+  margin-bottom: 1rem;
+}
+
+.tbt-trust-card h4 {
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.tbt-trust-card p {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .tbt-contact-flex-container {
+    flex-direction: column;
+  }
+
+  .tbt-contact-info-section,
+  .tbt-contact-form-section {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .tbt-contact-stats-grid,
+  .tbt-trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tbt-contact-title {
+    font-size: 2rem;
+  }
+
+  .tbt-stat-number {
+    font-size: 2rem;
+  }
+
+  .tbt-contact-form-container {
+    padding: 1.5rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    padding: 10px 12px;
+  }
+
+  .tbt-submit-button {
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tbt-contact-stats-grid,
+  .tbt-trust-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tbt-contact-section {
+    padding: 2rem 1rem;
+  }
+
+  .tbt-contact-title {
+    font-size: 1.8rem;
+  }
+
+  .tbt-social-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .tbt-info-card,
+  .tbt-contact-form {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 347px) {
+  .tbt-contact-title {
+    font-size: 1.5rem;
+  }
+
+  .tbt-contact-subtitle {
+    font-size: 1rem;
+  }
+
+  .tbt-stat-number {
+    font-size: 1.8rem;
+  }
+
+  .tbt-stat-label {
+    font-size: 0.9rem;
+  }
+
+  .tbt-info-header h3 {
+    font-size: 1.2rem;
+  }
+
+  .tbt-contact-link,
+  .tbt-direction-link {
+    font-size: 0.9rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    padding: 0.6rem;
+    font-size: 0.9rem;
+  }
+
+  .tbt-submit-button {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  .tbt-social-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+
+  .tbt-trust-card {
+    padding: 1rem;
+  }
+
+  .tbt-trust-icon {
+    font-size: 1.5rem;
+  }
+
+  .tbt-trust-card h4 {
+    font-size: 1.1rem;
+  }
+
+  .tbt-trust-card p {
+    font-size: 0.8rem;
+  }
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  10% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  90% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+} 
